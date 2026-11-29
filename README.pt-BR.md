@@ -29,6 +29,10 @@
 ### 🛠️ Projetos
 
 - [**Stockflow**](https://github.com/dashqtech/stockflow-pdv): ERP e PDV para uma loja pequena. Defini os requisitos, o banco PostgreSQL e a arquitetura, e conduzi a implementação com Claude Code e Codex. Next.js, Electron, Supabase.
+- [**Carlão**](https://github.com/dashqtech/carlao-jogo): jogo 2D de batalha por turnos contra seis professores pelo campus, feito em grupo de quatro para a disciplina de POO. Java, Swing.
+- [**Programação Competitiva**](https://github.com/danidds07/programacao-competitiva): 29 problemas do CSES, Codeforces e AtCoder, de programação dinâmica a grafos e árvore geradora mínima. C, C++.
+- [**Automação de boletos**](https://github.com/danidds07/automacao-boletos-whatsapp): busca as contas da casa no Gmail e envia cada PDF para um grupo do WhatsApp, de forma agendada. Python, Selenium, IMAP.
+- [**Protocolo F.O.R.J.A.**](https://github.com/danidds07/protocolo-forja): o método que uso para fazer agentes de IA planejarem antes de codar: design doc, modelo de ameaças STRIDE, SLOs e ADRs. Markdown.
 - [**Trail Map**](https://github.com/danidds07/mapa-trilhas): grava e compartilha trilhas pelo GPS do celular. TCC em equipe, nota 9/10. JavaScript, Leaflet, Firebase. No ar: [trilhasapp2024.firebaseapp.com](https://trilhasapp2024.firebaseapp.com/)
 - [**Sistema de Delivery**](https://github.com/danidds07/sistema-delivery): pedidos de delivery com terminal e interface Swing sobre o mesmo banco SQLite, para a disciplina de POO. Java, JDBC.
 - [**Gerenciamento de Registros em C**](https://github.com/danidds07/c-gerenciamento-registros): CRUD em arquivo binário, com alteração no lugar e exclusão lógica e física. C.
