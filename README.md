@@ -1,9 +1,12 @@
-### Daniel Augusto Silva
+# Daniel Augusto Silva
 
-Computer Science student at UNESP (Bauru, Brazil) and IT technician, looking for a software development internship.
+I study Computer Science at UNESP Bauru and develop software at Dashq Tech. I’m looking for a software development internship, with interests in back-end development, data, and automation.
 
-Built [Stockflow](https://github.com/dashqtech/stockflow-pdv), an ERP with point of sale in daily use at a family store (800+ items, up to 45 sales a day); defined the requirements, the PostgreSQL database and the architecture, and led the implementation with Claude Code and Codex up to 562 automated tests. Also solved [29 competitive programming problems](https://github.com/danidds07/programacao-competitiva) in C/C++, wrote a [Python automation](https://github.com/danidds07/automacao-boletos-whatsapp) that sends household bills from Gmail to WhatsApp, and built [Carlão](https://github.com/dashqtech/carlao-jogo), a Java game, with a team of four.
+## Selected projects
 
-**Tech:** Python, C, C++, Java, SQL, PostgreSQL, Git, Linux, Playwright
+- **[Stockflow](https://github.com/dashqtech/stockflow-pdv)** — Retail ERP and point of sale that replaced a family store’s paper ledger. It supports over 800 catalog items and 20–45 sales a day. I defined the requirements, architecture, and PostgreSQL database and set up CI with GitHub Actions. The project reached 562 automated tests and 19 end-to-end scenarios.
+- **[Gmail-to-WhatsApp automation](https://github.com/danidds07/automacao-boletos-whatsapp)** — Python script that fetches bills via IMAP, organizes PDFs by month, and forwards them without sending duplicates.
+- **[Delivery system](https://github.com/danidds07/sistema-delivery)** — Java CLI and Swing GUI that share a SQLite database through JDBC.
+- **[Competitive programming](https://github.com/danidds07/programacao-competitiva)** — 29 C/C++ solutions covering graphs, dynamic programming, and union-find.
 
-[daniel.augusto3451@gmail.com](mailto:daniel.augusto3451@gmail.com) · [danidds07.github.io](https://danidds07.github.io) · [LinkedIn](https://www.linkedin.com/in/daniel-augusto-silva/) · <sub>[Português](README.pt-BR.md)</sub>
+[Portfolio](https://danidds07.github.io) · [LinkedIn](https://www.linkedin.com/in/daniel-augusto-silva/) · [Português](README.pt-BR.md)
