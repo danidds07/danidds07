@@ -1,9 +1,9 @@
-### Oi, sou o Daniel 👋
+### Daniel Augusto Silva
 
-Estudo Ciência da Computação na UNESP Bauru e gosto de construir software que as pessoas usam todo dia. Meu principal projeto é o [Stockflow](https://github.com/dashqtech/stockflow-pdv), um ERP com PDV que roda na loja da minha família, com mais de 800 itens e 562 testes automatizados. Programo principalmente em Python e C, e também em C++, Java e SQL.
+Estudante de Ciência da Computação na UNESP Bauru e técnico em Informática, em busca de estágio em desenvolvimento de software.
 
-- 🔭 Procurando estágio em desenvolvimento de software
-- 🛠️ Ultimamente: [programação competitiva em C/C++](https://github.com/danidds07/programacao-competitiva), uma [automação de boletos em Python](https://github.com/danidds07/automacao-boletos-whatsapp) e o [Carlão](https://github.com/dashqtech/carlao-jogo), um jogo em Java feito em grupo
-- 📥 [daniel.augusto3451@gmail.com](mailto:daniel.augusto3451@gmail.com) · [site](https://danidds07.github.io) · [LinkedIn](https://www.linkedin.com/in/daniel-augusto-silva/)
+Construí o [Stockflow](https://github.com/dashqtech/stockflow-pdv), ERP com PDV em uso diário numa loja da família (mais de 800 itens, até 45 vendas por dia); defini requisitos, banco PostgreSQL e arquitetura e conduzi a implementação com Claude Code e Codex até 562 testes automatizados. Também resolvi [29 problemas de programação competitiva](https://github.com/danidds07/programacao-competitiva) em C/C++, escrevi uma [automação em Python](https://github.com/danidds07/automacao-boletos-whatsapp) que leva os boletos da casa do Gmail para o WhatsApp e fiz o [Carlão](https://github.com/dashqtech/carlao-jogo), jogo em Java, em grupo de quatro.
 
-<sub>[English](README.md)</sub>
+**Tecnologias:** Python, C, C++, Java, SQL, PostgreSQL, Git, Linux, Playwright
+
+[daniel.augusto3451@gmail.com](mailto:daniel.augusto3451@gmail.com) · [danidds07.github.io](https://danidds07.github.io) · [LinkedIn](https://www.linkedin.com/in/daniel-augusto-silva/) · <sub>[English](README.md)</sub>
