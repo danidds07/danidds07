@@ -24,7 +24,7 @@
 - 🧾 Construí e mantenho o **Stockflow**, ERP com PDV usado todo dia por uma loja da família: 800+ itens, até 45 vendas por dia e 562 testes automatizados.
 - 🌐 Coloquei no ar o site da **Nubio Tech**, que aparece em primeiro no Google, com 100 em SEO no PageSpeed.
 - 🎥 Edito as aulas do **CODEQUEST**, canal de extensão da UNESP que ensina desenvolvimento de jogos em Godot de graça (mais de 6 mil views orgânicas).
-- 🔎 Busco estágio em desenvolvimento ou QA: remoto, híbrido ou presencial na região de Bauru.
+- 🔎 Busco estágio em desenvolvimento de software (back-end, dados ou automação): remoto, híbrido ou presencial na região de Bauru.
 
 ### 🛠️ Projetos
 

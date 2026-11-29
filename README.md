@@ -24,7 +24,7 @@
 - 🧾 I built and maintain **Stockflow**, an ERP with point of sale used every day by a family store: 800+ items, up to 45 sales a day and 562 automated tests.
 - 🌐 I launched the **Nubio Tech** website, which ranks first on Google with a 100 SEO score on PageSpeed.
 - 🎥 I edit the lessons of **CODEQUEST**, a UNESP outreach channel that teaches game development in Godot for free (6,000+ organic views).
-- 🔎 Looking for a software development or QA internship: remote, hybrid or on-site around Bauru.
+- 🔎 Looking for a software development internship (back-end, data or automation): remote, hybrid or on-site around Bauru.
 
 ### 🛠️ Projects
 
