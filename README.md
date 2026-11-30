@@ -1,15 +1,15 @@
 # Daniel Augusto Silva
 
-[Português](README.pt-BR.md)
+[English](README.en.md)
 
-I study Computer Science at UNESP Bauru and develop software at Dashq Tech. I’m looking for a software development internship, with interests in back-end development, data, and automation.
+Estudo Ciência da Computação na UNESP Bauru e desenvolvo software na Dashq Tech. Busco estágio em desenvolvimento de software, com interesse em back-end, dados e automação.
 
-## Selected projects
+## Projetos selecionados
 
-- **[Stockflow](https://github.com/dashqtech/stockflow-pdv)** — Retail ERP and point of sale that replaced a family store’s paper ledger. It supports over 800 catalog items and 20–45 sales a day. I defined the requirements, architecture, and PostgreSQL database and set up CI with GitHub Actions. The project reached 562 automated tests and 19 end-to-end scenarios.
-- **[Gmail-to-WhatsApp automation](https://github.com/danidds07/automacao-boletos-whatsapp)** — Python script that fetches bills via IMAP, organizes PDFs by month, and forwards them without sending duplicates.
-- **[Delivery system](https://github.com/danidds07/sistema-delivery)** — Java CLI and Swing GUI that share a SQLite database through JDBC.
-- **[Trail Map](https://github.com/danidds07/mapa-trilhas)** — Led a four-person team building a web app for recording and sharing GPS trails. The project was selected for presentation at COTUCA in Campinas.
-- **[Competitive programming](https://github.com/danidds07/programacao-competitiva)** — 29 C/C++ solutions covering graphs, dynamic programming, and union-find.
+- **[Stockflow](https://github.com/dashqtech/stockflow-pdv)** — ERP com PDV que substituiu a caderneta de uma loja familiar. O sistema é usado diariamente, com mais de 800 itens cadastrados e 20 a 45 vendas por dia. Defini os requisitos, a arquitetura e o banco PostgreSQL e configurei a integração contínua no GitHub Actions. O projeto chegou a 562 testes automatizados e 19 cenários de ponta a ponta.
+- **[Automação de boletos](https://github.com/danidds07/automacao-boletos-whatsapp)** — Script Python que busca boletos via IMAP, organiza os PDFs por mês e os encaminha pelo WhatsApp sem duplicar envios.
+- **[Sistema de delivery](https://github.com/danidds07/sistema-delivery)** — Aplicação Java com interface de terminal e interface gráfica em Swing, ambas conectadas ao mesmo banco SQLite via JDBC.
+- **[Mapa de Trilhas](https://github.com/danidds07/mapa-trilhas)** — Liderei uma equipe de quatro pessoas no desenvolvimento de uma aplicação web para gravar e compartilhar trilhas por GPS. O TCC foi selecionado para apresentação no COTUCA, em Campinas.
+- **[Programação competitiva](https://github.com/danidds07/programacao-competitiva)** — 29 soluções em C/C++ com grafos, programação dinâmica e union-find.
 
-[Portfolio](https://danidds07.github.io) · [LinkedIn](https://www.linkedin.com/in/daniel-augusto-silva/)
+[Portfólio](https://danidds07.github.io) · [LinkedIn](https://www.linkedin.com/in/daniel-augusto-silva/)
