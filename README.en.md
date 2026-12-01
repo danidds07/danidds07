@@ -1,17 +1,23 @@
 # Daniel Augusto Silva
 
-[Português](README.md)
+I’m a Computer Science student at UNESP Bauru in Brazil, with a technical diploma in IT. I share the things I build here, from a sales system for my family’s shop to a Python script that forwards our apartment bills.
 
-I study Computer Science at UNESP Bauru, in Brazil, and build custom systems and websites for small businesses through Dashq Tech. Looking for a software development internship (back-end, data and automation), 30 hours a week, on-site, hybrid or remote.
+At Dashq Tech, I build software and websites for small businesses. One project started at my aunt’s sewing supply shop. She kept track of sales in a notebook, so I built Stockflow to let her record a sale and update her inventory in one place.
+
+[Ler em português](https://github.com/danidds07/danidds07/blob/main/README.md) · [LinkedIn](https://www.linkedin.com/in/daniel-augusto-silva/) · [Portfolio](https://danidds07.github.io) · [Email](mailto:daniel.augusto3451@gmail.com)
 
 ## Projects
 
-- **[Stockflow](https://github.com/dashqtech/stockflow-pdv)**: ERP with point of sale that replaced a store's paper notebook; in daily use with 800+ items and 20 to 45 sales a day, with no monthly fee. Defined the requirements, the PostgreSQL database and the architecture, and led the implementation with Claude Code and Codex up to 562 automated tests.
-- **[Bill automation](https://github.com/danidds07/automacao-boletos-whatsapp)**: the apartment's bills landed in my inbox and I forwarded them one by one to the house group. Wrote a Python script that reads Gmail over IMAP and sends each PDF to WhatsApp, without duplicates.
-- **[Competitive programming](https://github.com/danidds07/programacao-competitiva)**: 29 problems from CSES, Codeforces and AtCoder solved in C and C++ (dynamic programming, graphs, minimum spanning trees and union-find).
-- **[Delivery system](https://github.com/danidds07/sistema-delivery)**: OOP course project in Java, with a terminal and a Swing interface over the same SQLite database, through JDBC.
-- **[Trail map](https://github.com/danidds07/mapa-trilhas)**: final project of my IT technical program; led a group of 4 on an app that records hiking trails with GPS. Graded 9 out of 10 and selected for presentation at COTUCA, in Campinas.
+| Project | My contribution |
+| --- | --- |
+| [Stockflow](https://github.com/dashqtech/stockflow-pdv) | I designed the PostgreSQL database and developed the sales and inventory system. The shop uses it every day to manage over 800 items. The repository includes architecture notes and screenshots. |
+| [Carlão](https://github.com/dashqtech/carlao-jogo) | In a team of four at UNESP, we built a 2D game in Java and Swing where Carlão challenges six professors across campus. I connected the map, menus, and battles, and implemented character progression and the move selection after each victory. |
+| [Nubio Tech website](https://nubiotech.com.br) | I turned the company’s sales presentation into a website using React and Vite. I built a return-on-investment calculator and organized the content in JSON so it would be easy to update. |
+| [Bill forwarding](https://github.com/danidds07/automacao-boletos-whatsapp) | I wrote a Python script that forwards our apartment bills from Gmail to our household WhatsApp group. It tracks which PDFs it has already sent to avoid duplicates. |
+| [Trail map](https://github.com/danidds07/mapa-trilhas) | I led a team of four for my technical diploma project. We used the browser’s GPS to record hiking routes and Leaflet to draw them on a map. The project earned 9 out of 10 and was selected for presentation at COTUCA. |
 
-Tech: Python | C | C++ | Java | SQL | PostgreSQL | Git | Linux
+## At UNESP
 
-[Website](https://danidds07.github.io) | [LinkedIn](https://www.linkedin.com/in/daniel-augusto-silva/) | daniel.augusto3451@gmail.com
+I contribute to **CODEQUEST**, a university outreach project that teaches game development with Godot. I edit the video lessons in DaVinci Resolve and review their technical content before publication.
+
+I use C and C++ to practice algorithms and data structures. My [competitive programming repository](https://github.com/danidds07/programacao-competitiva) includes solutions to graph and dynamic programming problems. For my object-oriented programming course, I built a [delivery system in Java](https://github.com/danidds07/sistema-delivery) with terminal and Swing interfaces backed by the same SQLite database.

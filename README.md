@@ -1,17 +1,23 @@
 # Daniel Augusto Silva
 
-[English](README.en.md)
+Estudo Ciência da Computação na UNESP Bauru e sou técnico em Informática. Aqui compartilho o que desenvolvo, de um sistema de vendas para o comércio da minha família a um script em Python que encaminha os boletos do apartamento.
 
-Estudo Ciência da Computação na UNESP Bauru e atendo pequenos negócios pela Dashq Tech, com sistemas e sites sob medida. Busco estágio em desenvolvimento de software (back-end, dados e automação), 30h semanais, presencial, híbrido ou remoto.
+Pela Dashq Tech, desenvolvo sistemas e sites para pequenos negócios. Um desses projetos começou na loja de armarinhos da minha tia. Ela anotava as vendas em um caderno, e eu criei o Stockflow para que pudesse registrar cada venda e atualizar o estoque no mesmo lugar.
+
+[Read in English](https://github.com/danidds07/danidds07/blob/main/README.en.md) · [LinkedIn](https://www.linkedin.com/in/daniel-augusto-silva/) · [Portfólio](https://danidds07.github.io) · [E-mail](mailto:daniel.augusto3451@gmail.com)
 
 ## Projetos
 
-- **[Stockflow](https://github.com/dashqtech/stockflow-pdv)**: ERP com PDV que substituiu o caderno de uma loja; em uso diário com mais de 800 itens e 20 a 45 vendas por dia, sem mensalidade. Defini requisitos, banco PostgreSQL e arquitetura e conduzi a implementação com Claude Code e Codex até 562 testes automatizados.
-- **[Automação de boletos](https://github.com/danidds07/automacao-boletos-whatsapp)**: as contas do apartamento chegavam no meu e-mail e eu mandava uma por uma no grupo da casa. Escrevi um script em Python que lê o Gmail por IMAP e envia cada PDF no WhatsApp, sem duplicar.
-- **[Programação competitiva](https://github.com/danidds07/programacao-competitiva)**: 29 problemas do CSES, Codeforces e AtCoder resolvidos em C e C++ (programação dinâmica, grafos, árvore geradora mínima e union-find).
-- **[Sistema de delivery](https://github.com/danidds07/sistema-delivery)**: projeto de POO em Java com terminal e interface Swing sobre o mesmo banco SQLite, via JDBC.
-- **[Mapa de trilhas](https://github.com/danidds07/mapa-trilhas)**: TCC do técnico; liderei um grupo de 4 num app que grava trilhas pelo GPS. Nota 9 e selecionado para apresentação no COTUCA, em Campinas.
+| Projeto | Minha contribuição |
+| --- | --- |
+| [Stockflow](https://github.com/dashqtech/stockflow-pdv) | Modelei o banco em PostgreSQL e desenvolvi o sistema de vendas e estoque. A loja usa o sistema diariamente para administrar mais de 800 itens. O repositório apresenta a arquitetura e as telas. |
+| [Carlão](https://github.com/dashqtech/carlao-jogo) | Em um grupo de quatro na UNESP, fizemos um jogo 2D em Java e Swing em que o Carlão desafia seis professores pelo campus. Integrei o mapa, os menus e as batalhas e implementei a progressão e a escolha de golpes após cada vitória. |
+| [Site da Nubio Tech](https://nubiotech.com.br) | Transformei a apresentação comercial da empresa em um site com React e Vite. Desenvolvi uma calculadora de retorno sobre investimento e organizei o conteúdo em JSON para facilitar as atualizações. |
+| [Automação de boletos](https://github.com/danidds07/automacao-boletos-whatsapp) | Escrevi um script em Python para encaminhar as contas do apartamento do Gmail ao grupo da casa no WhatsApp. Ele identifica os PDFs já enviados para evitar duplicatas. |
+| [Mapa de trilhas](https://github.com/danidds07/mapa-trilhas) | Liderei uma equipe de quatro no TCC do técnico. Usamos o GPS do navegador para registrar o percurso e o Leaflet para desenhá-lo no mapa. O projeto recebeu nota 9 e foi selecionado para apresentação no COTUCA. |
 
-Tecnologias: Python | C | C++ | Java | SQL | PostgreSQL | Git | Linux
+## Na UNESP
 
-[Site](https://danidds07.github.io) | [LinkedIn](https://www.linkedin.com/in/daniel-augusto-silva/) | daniel.augusto3451@gmail.com
+Participo do **CODEQUEST**, projeto de extensão que ensina desenvolvimento de jogos com Godot. Edito as aulas em vídeo no DaVinci Resolve e reviso o conteúdo técnico antes da publicação.
+
+Na graduação, uso C e C++ para praticar algoritmos e estruturas de dados. Reuni minhas soluções de grafos e programação dinâmica no [repositório de programação competitiva](https://github.com/danidds07/programacao-competitiva). Em programação orientada a objetos, desenvolvi um [sistema de delivery em Java](https://github.com/danidds07/sistema-delivery) com interfaces de terminal e Swing que usam o mesmo banco SQLite.
