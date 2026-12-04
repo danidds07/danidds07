@@ -48,3 +48,10 @@
 | [Automação de boletos](https://github.com/danidds07/automacao-boletos-whatsapp) | Gmail → WhatsApp, sem envios duplicados | Python · Selenium · IMAP |
 | [Carlão](https://github.com/dashqtech/carlao-jogo) | Jogo 2D de batalha por turnos, em grupo de 4 | Java · Swing |
 | [Trail Map](https://github.com/danidds07/mapa-trilhas) | Trilhas gravadas pelo GPS; nota 9 e apresentado no COTUCA | JavaScript · Leaflet · Firebase |
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danidds07/danidds07/output/github-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/danidds07/danidds07/output/github-snake.svg" alt="Cobrinha percorrendo o gráfico de contribuições do GitHub">
+  </picture>
+</p>

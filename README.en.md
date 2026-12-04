@@ -48,3 +48,10 @@
 | [Bill automation](https://github.com/danidds07/automacao-boletos-whatsapp) | Gmail → WhatsApp, with no duplicate sends | Python · Selenium · IMAP |
 | [Carlão](https://github.com/dashqtech/carlao-jogo) | Turn-based 2D game, built by a team of 4 | Java · Swing |
 | [Trail Map](https://github.com/danidds07/mapa-trilhas) | Hiking trails recorded with GPS; graded 9 and presented at COTUCA | JavaScript · Leaflet · Firebase |
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danidds07/danidds07/output/github-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/danidds07/danidds07/output/github-snake.svg" alt="Snake eating the GitHub contribution graph">
+  </picture>
+</p>
