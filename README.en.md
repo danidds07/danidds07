@@ -32,11 +32,11 @@
 ### Stats
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=danidds07&theme=tokyonight" alt="Daniel's GitHub contributions over time" width="100%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=danidds07&theme=github_dark" alt="Daniel's GitHub contributions over time" width="100%">
 </p>
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=danidds07&theme=tokyonight" alt="GitHub stats" height="170">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=danidds07&theme=tokyonight" alt="Languages with the most commits" height="170">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=danidds07&theme=github_dark" alt="GitHub stats" height="170">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=danidds07&theme=github_dark" alt="Languages with the most commits" height="170">
 </p>
 
 ### Featured projects
