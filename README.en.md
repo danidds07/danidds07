@@ -1,23 +1,37 @@
+<img src="assets/banner.jpg" alt="Blue cover with a hexagon network and the Unesp logo" width="100%">
+
 # Daniel Augusto Silva
 
-I’m a Computer Science student at UNESP Bauru in Brazil, with a technical diploma in IT. I share the things I build here, from a sales system for my family’s shop to a Python script that forwards our apartment bills.
+**Software developer** · Python · C · Java · SQL
 
-At Dashq Tech, I build software and websites for small businesses. One project started at my aunt’s sewing supply shop. She kept track of sales in a notebook, so I built Stockflow to let her record a sale and update her inventory in one place.
+I build systems that solve real problems. The biggest one is **Stockflow**, an ERP with point of sale that replaced the paper notebook at my aunt's sewing supply shop and now records 20 to 45 sales a day. Through **Dashq Tech**, I build systems and websites for small businesses in Brazil.
 
-[Ler em português](https://github.com/danidds07/danidds07/blob/main/README.md) · [LinkedIn](https://www.linkedin.com/in/daniel-augusto-silva/) · [Portfolio](https://danidds07.github.io) · [Email](mailto:daniel.augusto3451@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-daniel--augusto--silva-1d7ce6?style=flat-square&logo=linkedin&logoColor=white&labelColor=0c264b)](https://www.linkedin.com/in/daniel-augusto-silva/)
+[![Website](https://img.shields.io/badge/site-danidds07.github.io-1d7ce6?style=flat-square&logo=githubpages&logoColor=white&labelColor=0c264b)](https://danidds07.github.io)
+[![E-mail](https://img.shields.io/badge/e--mail-daniel.augusto3451%40gmail.com-1d7ce6?style=flat-square&logo=gmail&logoColor=white&labelColor=0c264b)](mailto:daniel.augusto3451@gmail.com)
+[![Português](https://img.shields.io/badge/ler%20em-português-3fc1ff?style=flat-square&labelColor=0c264b)](README.md)
+
+<img src="assets/numeros-en.svg" alt="In numbers: 800+ items in Stockflow, 20 to 45 sales a day, 562 automated tests and a 100/100 SEO score on the Nubio Tech website" width="100%">
 
 ## Projects
 
-| Project | My contribution |
-| --- | --- |
-| [Stockflow](https://github.com/dashqtech/stockflow-pdv) | I designed the PostgreSQL database and developed the sales and inventory system. The shop uses it every day to manage over 800 items. The repository includes architecture notes and screenshots. |
-| [Carlão](https://github.com/dashqtech/carlao-jogo) | In a team of four at UNESP, we built a 2D game in Java and Swing where Carlão challenges six professors across campus. I connected the map, menus, and battles, and implemented character progression and the move selection after each victory. |
-| [Nubio Tech website](https://nubiotech.com.br) | I turned the company’s sales presentation into a website using React and Vite. I built a return-on-investment calculator and organized the content in JSON so it would be easy to update. |
-| [Bill forwarding](https://github.com/danidds07/automacao-boletos-whatsapp) | I wrote a Python script that forwards our apartment bills from Gmail to our household WhatsApp group. It tracks which PDFs it has already sent to avoid duplicates. |
-| [Trail map](https://github.com/danidds07/mapa-trilhas) | I led a team of four for my technical diploma project. We used the browser’s GPS to record hiking routes and Leaflet to draw them on a map. The project earned 9 out of 10 and was selected for presentation at COTUCA. |
+| Project | What it is | Stack |
+| --- | --- | --- |
+| **[Stockflow](https://github.com/dashqtech/stockflow-pdv)** | ERP with point of sale in daily use: 800+ items and 20 to 45 sales a day, no monthly fee. Modeled the PostgreSQL database and defined the architecture and tests (562 + 19 scenarios). | PostgreSQL · Supabase · Electron |
+| **[Nubio Tech](https://nubiotech.com.br)** | Company website that replaced a PowerPoint deck: 100/100 SEO score and #1 on Google for the company name. | React · Vite · Cloudflare |
+| **[Bill automation](https://github.com/danidds07/automacao-boletos-whatsapp)** | Reads the apartment's bills from Gmail and posts each PDF to the WhatsApp group, without duplicates. | Python · Selenium · IMAP |
+| **[Carlão](https://github.com/dashqtech/carlao-jogo)** | Turn-based 2D game built by a team of 4: I wired the map, menus and battle together and made 37 of the 46 commits. | Java · Swing |
+| **[Trail Map](https://github.com/danidds07/mapa-trilhas)** | App that records hiking trails with GPS. Led the team of 4; graded 9 out of 10 and presented at COTUCA. | JavaScript · Leaflet · Firebase |
+| **[Competitive programming](https://github.com/danidds07/programacao-competitiva)** | 29 problems from CSES, Codeforces and AtCoder with DP, graphs and union-find. | C · C++ |
 
-## At UNESP
+<img src="assets/linha-do-tempo-en.svg" alt="Timeline: Trail Map in 2024, CRUD in C in October 2025, competitive programming in March 2026, delivery system in April, Stockflow in June, Nubio Tech in July, Carlão in September and the bill automation in October 2026" width="100%">
 
-I contribute to **CODEQUEST**, a university outreach project that teaches game development with Godot. I edit the video lessons in DaVinci Resolve and review their technical content before publication.
+<img src="assets/competitiva-en.svg" alt="Bar chart: 29 competitive programming problems by topic; fundamentals 7, two pointers and prefix sums 6, dynamic programming 6, graphs 5, minimum spanning tree and union-find 5" width="100%">
 
-I use C and C++ to practice algorithms and data structures. My [competitive programming repository](https://github.com/danidds07/programacao-competitiva) includes solutions to graph and dynamic programming problems. For my object-oriented programming course, I built a [delivery system in Java](https://github.com/danidds07/sistema-delivery) with terminal and Swing interfaces backed by the same SQLite database.
+## Stack
+
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java,postgres,sqlite,js,git,linux&perline=9" alt="Python, C, C++, Java, PostgreSQL, SQLite, JavaScript, Git and Linux">
+
+---
+
+Looking for a software development internship (back-end, data and automation): 30 hours a week, on-site, hybrid or remote. Computer Science at UNESP Bauru, Brazil.
