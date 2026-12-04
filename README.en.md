@@ -17,11 +17,11 @@
 
 ### About me
 
-- I build **[Stockflow](https://github.com/dashqtech/stockflow-pdv)**, an ERP with point of sale that replaced the paper notebook at my aunt's sewing supply shop: 800+ items and 20 to 45 sales a day.
-- I build systems and websites for small businesses at **[Dashq Tech](https://github.com/dashqtech)**; the [Nubio Tech](https://nubiotech.com.br) website scored 100/100 on SEO.
-- I practice algorithms in C and C++: [29 problems](https://github.com/danidds07/programacao-competitiva) from CSES, Codeforces and AtCoder.
-- I automate repetitive chores, like the [household bills](https://github.com/danidds07/automacao-boletos-whatsapp) that now go from Gmail straight to WhatsApp.
-- Looking for an internship in back-end, data and automation.
+It all started at my aunt's sewing supply shop, where sales were written down in a notebook. I built [Stockflow](https://github.com/dashqtech/stockflow-pdv) for her, and today the shop records 20 to 45 sales a day in the system and tracks more than 800 items. That's where I learned to model a database for real: a sale and its stock update have to be saved together, even if something fails halfway through.
+
+At [Dashq Tech](https://github.com/dashqtech) I also build systems and websites for small businesses, like the [Nubio Tech](https://nubiotech.com.br) website. And when something in my routine gets repetitive, I automate it: the apartment's bills landed in my inbox and I forwarded them one by one to the house group, until I wrote a [Python script](https://github.com/danidds07/automacao-boletos-whatsapp) to do it for me.
+
+I study Computer Science at UNESP Bauru, in Brazil, where I practice algorithms in C and C++ ([29 problems solved](https://github.com/danidds07/programacao-competitiva)), and I'm looking for an internship in back-end, data or automation.
 
 ### Tech
 

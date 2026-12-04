@@ -17,11 +17,11 @@
 
 ### Sobre mim
 
-- Desenvolvo o **[Stockflow](https://github.com/dashqtech/stockflow-pdv)**, ERP com PDV que substituiu o caderno da loja de armarinhos da minha tia: 800+ itens e 20 a 45 vendas por dia.
-- Faço sistemas e sites para pequenos negócios pela **[Dashq Tech](https://github.com/dashqtech)**; o site da [Nubio Tech](https://nubiotech.com.br) tirou 100/100 em SEO.
-- Treino algoritmos em C e C++: [29 problemas](https://github.com/danidds07/programacao-competitiva) do CSES, Codeforces e AtCoder.
-- Automatizo o que é repetitivo, como os [boletos da casa](https://github.com/danidds07/automacao-boletos-whatsapp), que saem do Gmail direto para o WhatsApp.
-- Busco estágio em back-end, dados e automação.
+Tudo começou na loja de armarinhos da minha tia, que anotava as vendas num caderno. Criei o [Stockflow](https://github.com/dashqtech/stockflow-pdv) para ela, e hoje a loja registra de 20 a 45 vendas por dia no sistema e controla mais de 800 itens. Foi ali que aprendi a modelar um banco de dados de verdade: a venda e a baixa no estoque precisam ser gravadas juntas, mesmo se alguma coisa falhar no meio do caminho.
+
+Pela [Dashq Tech](https://github.com/dashqtech) também faço sistemas e sites para pequenos negócios, como o site da [Nubio Tech](https://nubiotech.com.br). E quando alguma coisa da minha rotina fica repetitiva, eu automatizo: as contas do apartamento chegavam no meu e-mail e eu mandava uma por uma no grupo da casa, até escrever um [script em Python](https://github.com/danidds07/automacao-boletos-whatsapp) para fazer isso por mim.
+
+Estudo Ciência da Computação na UNESP Bauru, onde treino algoritmos em C e C++ ([29 problemas resolvidos](https://github.com/danidds07/programacao-competitiva)), e estou procurando estágio em back-end, dados ou automação.
 
 ### Tecnologias
 
