@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 420" width="1400" height="420" role="img" aria-labelledby="ttlen dtlen">
+<title id="ttlen">Timeline</title>
+<desc id="dtlen">2024: Trail Map (GPS trails · graded 9); Oct 2025: CRUD in C (binary file); Mar 2026: Competitive (29 problems · C/C++); Apr 2026: Delivery (Java · Swing · SQLite); Jun 2026: Stockflow (ERP in production); Jul 2026: Nubio Tech (100/100 SEO site); Sep 2026: Carlão (2D game in Java); Oct 2026: Bills bot (Gmail → WhatsApp)</desc>
+<style>text{font-family:Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif}</style>
+<defs>
+  <linearGradient id="gtlen" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0c264b"/><stop offset="0.55" stop-color="#134990"/><stop offset="1" stop-color="#0c264b"/>
+  </linearGradient>
+</defs>
+<rect width="1400" height="420" rx="22" fill="url(#gtlen)"/>
+<polygon points="109.8,17.0 109.8,63.0 70.0,86.0 30.2,63.0 30.2,17.0 70.0,-6.0" fill="none" stroke="#3fc1ff" stroke-opacity="0.16" stroke-width="2"/><polygon points="189.8,63.0 189.8,109.0 150.0,132.0 110.2,109.0 110.2,63.0 150.0,40.0" fill="none" stroke="#3fc1ff" stroke-opacity="0.16" stroke-width="2"/><polygon points="109.8,109.0 109.8,155.0 70.0,178.0 30.2,155.0 30.2,109.0 70.0,86.0" fill="none" stroke="#3fc1ff" stroke-opacity="0.16" stroke-width="2"/><polygon points="1369.8,357.0 1369.8,403.0 1330.0,426.0 1290.2,403.0 1290.2,357.0 1330.0,334.0" fill="none" stroke="#3fc1ff" stroke-opacity="0.16" stroke-width="2"/><polygon points="1289.8,311.0 1289.8,357.0 1250.0,380.0 1210.2,357.0 1210.2,311.0 1250.0,288.0" fill="none" stroke="#3fc1ff" stroke-opacity="0.16" stroke-width="2"/><circle cx="116" cy="63" r="5" fill="#3fc1ff" fill-opacity="0.35"/><circle cx="116" cy="109" r="5" fill="#3fc1ff" fill-opacity="0.35"/><circle cx="1284" cy="357" r="5" fill="#3fc1ff" fill-opacity="0.35"/>
+<text x="60" y="66" font-size="32" font-weight="700" fill="#ffffff">What I built</text>
+<line x1="135" y1="232" x2="1265" y2="232" stroke="#3fc1ff" stroke-opacity="0.55" stroke-width="3"/>
+<polygon points="150.6,223.0 150.6,241.0 135.0,250.0 119.4,241.0 119.4,223.0 135.0,214.0" fill="#1d7ce6" stroke="#ffffff" stroke-width="2" stroke-opacity="0.8"/>
+<text x="135.0" y="120" text-anchor="middle" font-size="21" fill="#3fc1ff" font-weight="600">2024</text>
+<text x="135.0" y="152" text-anchor="middle" font-size="27" font-weight="700" fill="#ffffff">Trail Map</text>
+<text x="135.0" y="182" text-anchor="middle" font-size="19" fill="#b9d4f5">GPS trails · graded 9</text>
+<polygon points="312.0,223.0 312.0,241.0 296.4,250.0 280.8,241.0 280.8,223.0 296.4,214.0" fill="#1d7ce6" stroke="#ffffff" stroke-width="2" stroke-opacity="0.8"/>
+<text x="296.42857142857144" y="296" text-anchor="middle" font-size="21" fill="#3fc1ff" font-weight="600">Oct 2025</text>
+<text x="296.42857142857144" y="328" text-anchor="middle" font-size="27" font-weight="700" fill="#ffffff">CRUD in C</text>
+<text x="296.42857142857144" y="358" text-anchor="middle" font-size="19" fill="#b9d4f5">binary file</text>
+<polygon points="473.4,223.0 473.4,241.0 457.9,250.0 442.3,241.0 442.3,223.0 457.9,214.0" fill="#1d7ce6" stroke="#ffffff" stroke-width="2" stroke-opacity="0.8"/>
+<text x="457.85714285714283" y="120" text-anchor="middle" font-size="21" fill="#3fc1ff" font-weight="600">Mar 2026</text>
+<text x="457.85714285714283" y="152" text-anchor="middle" font-size="27" font-weight="700" fill="#ffffff">Competitive</text>
+<text x="457.85714285714283" y="182" text-anchor="middle" font-size="19" fill="#b9d4f5">29 problems · C/C++</text>
+<polygon points="634.9,223.0 634.9,241.0 619.3,250.0 603.7,241.0 603.7,223.0 619.3,214.0" fill="#1d7ce6" stroke="#ffffff" stroke-width="2" stroke-opacity="0.8"/>
+<text x="619.2857142857142" y="296" text-anchor="middle" font-size="21" fill="#3fc1ff" font-weight="600">Apr 2026</text>
+<text x="619.2857142857142" y="328" text-anchor="middle" font-size="27" font-weight="700" fill="#ffffff">Delivery</text>
+<text x="619.2857142857142" y="358" text-anchor="middle" font-size="19" fill="#b9d4f5">Java · Swing · SQLite</text>
+<polygon points="803.2,219.0 803.2,245.0 780.7,258.0 758.2,245.0 758.2,219.0 780.7,206.0" fill="#3fc1ff" stroke="#ffffff" stroke-width="2" stroke-opacity="0.8"/>
+<text x="780.7142857142857" y="120" text-anchor="middle" font-size="21" fill="#3fc1ff" font-weight="600">Jun 2026</text>
+<text x="780.7142857142857" y="152" text-anchor="middle" font-size="27" font-weight="700" fill="#ffffff">Stockflow</text>
+<text x="780.7142857142857" y="182" text-anchor="middle" font-size="19" fill="#b9d4f5">ERP in production</text>
+<polygon points="957.7,223.0 957.7,241.0 942.1,250.0 926.6,241.0 926.6,223.0 942.1,214.0" fill="#1d7ce6" stroke="#ffffff" stroke-width="2" stroke-opacity="0.8"/>
+<text x="942.1428571428571" y="296" text-anchor="middle" font-size="21" fill="#3fc1ff" font-weight="600">Jul 2026</text>
+<text x="942.1428571428571" y="328" text-anchor="middle" font-size="27" font-weight="700" fill="#ffffff">Nubio Tech</text>
+<text x="942.1428571428571" y="358" text-anchor="middle" font-size="19" fill="#b9d4f5">100/100 SEO site</text>
+<polygon points="1119.2,223.0 1119.2,241.0 1103.6,250.0 1088.0,241.0 1088.0,223.0 1103.6,214.0" fill="#1d7ce6" stroke="#ffffff" stroke-width="2" stroke-opacity="0.8"/>
+<text x="1103.5714285714284" y="120" text-anchor="middle" font-size="21" fill="#3fc1ff" font-weight="600">Sep 2026</text>
+<text x="1103.5714285714284" y="152" text-anchor="middle" font-size="27" font-weight="700" fill="#ffffff">Carlão</text>
+<text x="1103.5714285714284" y="182" text-anchor="middle" font-size="19" fill="#b9d4f5">2D game in Java</text>
+<polygon points="1280.6,223.0 1280.6,241.0 1265.0,250.0 1249.4,241.0 1249.4,223.0 1265.0,214.0" fill="#1d7ce6" stroke="#ffffff" stroke-width="2" stroke-opacity="0.8"/>
+<text x="1265.0" y="296" text-anchor="middle" font-size="21" fill="#3fc1ff" font-weight="600">Oct 2026</text>
+<text x="1265.0" y="328" text-anchor="middle" font-size="27" font-weight="700" fill="#ffffff">Bills bot</text>
+<text x="1265.0" y="358" text-anchor="middle" font-size="19" fill="#b9d4f5">Gmail → WhatsApp</text>
+</svg>
