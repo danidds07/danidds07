@@ -1,37 +1,50 @@
 <img src="assets/banner.jpg" alt="Capa azul com rede de hexágonos e o logo da Unesp" width="100%">
 
-# Daniel Augusto Silva
+<h1 align="center">Oi, sou o Daniel :)</h1>
 
-**Desenvolvedor de software** · Python · C · Java · SQL
+<p align="center">
+  <a href="https://danidds07.github.io">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1400&color=3FC1FF&center=true&vCenter=true&width=560&lines=Desenvolvedor+de+software;Python+%C2%B7+C+%C2%B7+Java+%C2%B7+SQL;Criei+o+Stockflow%2C+um+ERP+em+uso+di%C3%A1rio;Sistemas+e+sites+pela+Dashq+Tech" alt="Desenvolvedor de software. Python, C, Java e SQL. Criei o Stockflow, um ERP em uso diário. Sistemas e sites pela Dashq Tech.">
+  </a>
+</p>
 
-Construo sistemas que resolvem problema de verdade. O maior deles é o **Stockflow**, um ERP com PDV que substituiu o caderno da loja de armarinhos da minha tia e hoje registra de 20 a 45 vendas por dia. Pela **Dashq Tech**, faço sistemas e sites para pequenos negócios.
+<p align="center">
+  <a href="https://www.linkedin.com/in/daniel-augusto-silva/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://danidds07.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0c264b?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio"></a>
+  <a href="mailto:daniel.augusto3451@gmail.com"><img src="https://img.shields.io/badge/E--mail-1d7ce6?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
+  <a href="README.en.md"><img src="https://img.shields.io/badge/English-3fc1ff?style=for-the-badge&logoColor=white" alt="Read in English"></a>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-daniel--augusto--silva-1d7ce6?style=flat-square&logo=linkedin&logoColor=white&labelColor=0c264b)](https://www.linkedin.com/in/daniel-augusto-silva/)
-[![Site](https://img.shields.io/badge/site-danidds07.github.io-1d7ce6?style=flat-square&logo=githubpages&logoColor=white&labelColor=0c264b)](https://danidds07.github.io)
-[![E-mail](https://img.shields.io/badge/e--mail-daniel.augusto3451%40gmail.com-1d7ce6?style=flat-square&logo=gmail&logoColor=white&labelColor=0c264b)](mailto:daniel.augusto3451@gmail.com)
-[![English](https://img.shields.io/badge/read%20in-English-3fc1ff?style=flat-square&labelColor=0c264b)](README.en.md)
+### Sobre mim
 
-<img src="assets/numeros.svg" alt="Em números: 800+ itens no Stockflow, 20 a 45 vendas por dia, 562 testes automatizados e 100/100 em SEO no site da Nubio Tech" width="100%">
+- Desenvolvo o **[Stockflow](https://github.com/dashqtech/stockflow-pdv)**, ERP com PDV que substituiu o caderno da loja de armarinhos da minha tia: 800+ itens e 20 a 45 vendas por dia.
+- Faço sistemas e sites para pequenos negócios pela **[Dashq Tech](https://github.com/dashqtech)**; o site da [Nubio Tech](https://nubiotech.com.br) tirou 100/100 em SEO.
+- Treino algoritmos em C e C++: [29 problemas](https://github.com/danidds07/programacao-competitiva) do CSES, Codeforces e AtCoder.
+- Automatizo o que é repetitivo, como os [boletos da casa](https://github.com/danidds07/automacao-boletos-whatsapp), que saem do Gmail direto para o WhatsApp.
+- Busco estágio em back-end, dados e automação.
 
-## Projetos
+### Tecnologias
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,postgres,sqlite,js,html,css,git,linux,vscode&perline=12" alt="Python, C, C++, Java, PostgreSQL, SQLite, JavaScript, HTML, CSS, Git, Linux e VS Code">
+</p>
+
+### Estatísticas
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=danidds07&theme=tokyonight" alt="Contribuições de Daniel no GitHub ao longo do tempo" width="100%">
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=danidds07&theme=tokyonight" alt="Estatísticas do GitHub" height="170">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=danidds07&theme=tokyonight" alt="Linguagens com mais commits" height="170">
+</p>
+
+### Projetos em destaque
 
 | Projeto | O que é | Stack |
 | --- | --- | --- |
-| **[Stockflow](https://github.com/dashqtech/stockflow-pdv)** | ERP com PDV em uso diário: 800+ itens e 20 a 45 vendas por dia, sem mensalidade. Modelei o banco PostgreSQL e defini a arquitetura e os testes (562 + 19 cenários). | PostgreSQL · Supabase · Electron |
-| **[Nubio Tech](https://nubiotech.com.br)** | Site institucional que substituiu a apresentação em PowerPoint: 100/100 em SEO e 1º no Google para o nome da empresa. | React · Vite · Cloudflare |
-| **[Automação de boletos](https://github.com/danidds07/automacao-boletos-whatsapp)** | Lê as contas do apartamento no Gmail e manda cada PDF no grupo do WhatsApp, sem duplicar. | Python · Selenium · IMAP |
-| **[Carlão](https://github.com/dashqtech/carlao-jogo)** | Jogo 2D de batalha por turnos em grupo de 4: integrei mapa, menus e batalha e fiz 37 dos 46 commits. | Java · Swing |
-| **[Trail Map](https://github.com/danidds07/mapa-trilhas)** | App que grava trilhas pelo GPS. Liderei o grupo de 4; nota 9 e apresentado no COTUCA. | JavaScript · Leaflet · Firebase |
-| **[Programação competitiva](https://github.com/danidds07/programacao-competitiva)** | 29 problemas de CSES, Codeforces e AtCoder com DP, grafos e union-find. | C · C++ |
-
-<img src="assets/linha-do-tempo.svg" alt="Linha do tempo: Trail Map em 2024, CRUD em C em outubro de 2025, programação competitiva em março de 2026, sistema de delivery em abril, Stockflow em junho, Nubio Tech em julho, Carlão em setembro e automação de boletos em outubro de 2026" width="100%">
-
-<img src="assets/competitiva.svg" alt="Gráfico de barras: 29 problemas de programação competitiva por tema; fundamentos 7, dois ponteiros e prefixos 6, programação dinâmica 6, grafos 5, árvore geradora mínima e union-find 5" width="100%">
-
-## Stack
-
-<img src="https://skillicons.dev/icons?i=python,c,cpp,java,postgres,sqlite,js,git,linux&perline=9" alt="Python, C, C++, Java, PostgreSQL, SQLite, JavaScript, Git e Linux">
-
----
-
-Busco estágio em desenvolvimento de software (back-end, dados e automação): 30h por semana, presencial, híbrido ou remoto. Ciência da Computação na UNESP Bauru.
+| [Stockflow](https://github.com/dashqtech/stockflow-pdv) | ERP com PDV em uso diário numa loja; 562 testes automatizados | PostgreSQL · Supabase · Electron |
+| [Nubio Tech](https://nubiotech.com.br) | Site institucional, 100/100 em SEO e 1º no Google | React · Vite · Cloudflare |
+| [Automação de boletos](https://github.com/danidds07/automacao-boletos-whatsapp) | Gmail → WhatsApp, sem envios duplicados | Python · Selenium · IMAP |
+| [Carlão](https://github.com/dashqtech/carlao-jogo) | Jogo 2D de batalha por turnos, em grupo de 4 | Java · Swing |
+| [Trail Map](https://github.com/danidds07/mapa-trilhas) | Trilhas gravadas pelo GPS; nota 9 e apresentado no COTUCA | JavaScript · Leaflet · Firebase |
